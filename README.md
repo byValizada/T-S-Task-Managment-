@@ -97,4 +97,4 @@ task-manager/
 •	Statistika paneli (ümumi rəqəmlər və qrafiklər)
 •	Tapşırıq sıralama (tarixə, prioritetə, statusa görə)
 •	Backend inteqrasiyası (hazırda localStorage istifadə olunur)
-— Son —
+
